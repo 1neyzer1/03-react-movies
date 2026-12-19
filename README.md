@@ -20,6 +20,7 @@ npm run dev
 ## Перевірка
 
 ```bash
+npm test
 npm run build
 npm run format:check
 npm run preview

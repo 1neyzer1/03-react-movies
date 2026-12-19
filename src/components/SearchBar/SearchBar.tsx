@@ -6,7 +6,7 @@ interface SearchBarProps {
 }
 
 export default function SearchBar({ onSubmit }: SearchBarProps) {
-  async function handleAction(formData: FormData): Promise<void> {
+  function handleAction(formData: FormData): void {
     const value = formData.get('query');
     const query = typeof value === 'string' ? value.trim() : '';
 
@@ -15,7 +15,7 @@ export default function SearchBar({ onSubmit }: SearchBarProps) {
       return;
     }
 
-    await onSubmit(query);
+    void onSubmit(query);
   }
 
   return (
