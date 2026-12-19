@@ -1,5 +1,8 @@
 # React Movies
 
+- **Жива сторінка** — [React Movies на Vercel](https://03-react-movies-alpha-steel.vercel.app)
+- **Репозиторій** — [03-react-movies на GitHub](https://github.com/1neyzer1/03-react-movies)
+
 Пошук фільмів через TMDB на React 19, TypeScript і Vite.
 
 ## Локальний запуск
